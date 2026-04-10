@@ -4,17 +4,17 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "repoindex-bundle-official"
-version = "0.1.0"
+version = "2.0.0"
 description = "Curated first-party plugin bundle for repoindex"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
-    "repoindex[semantic]",
-    "repoindex-analyzer-python",
-    "repoindex-analyzer-json",
-    "repoindex-analyzer-c",
-    "repoindex-analyzer-bash",
-    "repoindex-backend-sqlite",
+    "repoindex[semantic]==2.0.0",
+    "repoindex-analyzer-python==2.0.0",
+    "repoindex-analyzer-json==2.0.0",
+    "repoindex-analyzer-c==2.0.0",
+    "repoindex-analyzer-bash==2.0.0",
+    "repoindex-backend-sqlite==2.0.0",
 ]
 
 [project.optional-dependencies]
@@ -24,3 +24,15 @@ test = [
     "pytest",
     "ruff",
 ]
+
+[tool.black]
+line-length = 88
+target-version = ["py313"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py313"
+
+[tool.mypy]
+python_version = "3.13"
+strict = true
